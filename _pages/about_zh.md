@@ -37,7 +37,7 @@
   <section class="academic-section" id="news">
     <h2><i class="section-heading-icon fas fa-bullhorn" aria-hidden="true"></i>最新动态</h2>
     <ul class="news-list" data-news-list>
-      <li><time>2026.12</time><div><span class="news-category">论文</span><span class="news-title">我们的论文《How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems》收到 <strong>USENIX Security 2027</strong> 的有条件录用通知（<strong>Accept on Shepherd Approval</strong>）。</span></div></li>
+      <li><time>2026.12</time><div><span class="news-category">论文</span><span class="news-title">第一作者论文“How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems”获 USENIX Security 2027（CCF-A，网络安全四大顶会之一）有条件录用（<strong>Accept on Shepherd Approval</strong>），丹佛见！</span></div></li>
       <li><time>2026.10</time><div><span class="news-category">获奖</span><span class="news-title">我在<a href="https://www.sjtu.edu.cn/">上海交通大学</a>获评<strong>2025–2026年度三好学生</strong>。</span></div></li>
       <li><time>2026.10</time><div><span class="news-category">获奖</span><span class="news-title">我们的团队在中国青年科技创新“揭榜挂帅”擂台赛中获所在赛道<strong>国家级二等奖</strong>。</span></div></li>
       <li><time>2026.10</time><div><span class="news-category">职业</span><span class="news-title">已抵达<a href="https://www.nii.ac.jp/en/">日本国立信息学研究所（NII）</a>，正式开始<a href="https://www.nii.ac.jp/en/about/international/mouresearch/">国际实习项目</a>。</span></div></li>
