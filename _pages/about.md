@@ -56,6 +56,7 @@ redirect_from:
   <section class="academic-section" id="news">
     <h2><i class="section-heading-icon fas fa-bullhorn" aria-hidden="true"></i>News</h2>
     <ul class="news-list" data-news-list>
+      <li><time>2026.12</time><div><span class="news-category">Paper</span><span class="news-title">Our paper “How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems” received an <strong>Accept on Shepherd Approval</strong> decision from <strong>USENIX Security 2027</strong>.</span></div></li>
       <li><time>2026.10</time><div><span class="news-category">Award</span><span class="news-title">I was named a <strong>2025–2026 Outstanding Student</strong> of <a href="https://www.sjtu.edu.cn/">Shanghai Jiao Tong University</a>.</span></div></li>
       <li><time>2026.10</time><div><span class="news-category">Award</span><span class="news-title">Our team won a <strong>National Second Prize</strong> in our track of the China Youth Sci-Tech Innovation “Open Competition for Key Projects” Challenge.</span></div></li>
       <li><time>2026.10</time><div><span class="news-category">Career</span><span class="news-title">I have arrived at the <a href="https://www.nii.ac.jp/en/">National Institute of Informatics (NII)</a> and started my internship through the <a href="https://www.nii.ac.jp/en/about/international/mouresearch/">NII International Internship Program</a>.</span></div></li>
@@ -153,9 +154,9 @@ redirect_from:
     <p class="section-note">My name is highlighted in bold.</p>
     <div class="publication-list">
       <article class="publication-row">
-        <div class="venue-badge"><strong>arXiv</strong><span>2026</span></div>
+        <div class="venue-badge"><strong>USENIX Security</strong><span>2027</span><span>Accept on Shepherd Approval</span></div>
         <div>
-          <h3><a href="https://arxiv.org/abs/2610.15529">Agent-Canary-Mas: End-to-End Evaluation of Protocol Risk in Long-Horizon Multi-Agent Systems</a></h3>
+          <h3><a href="https://arxiv.org/abs/2610.15529">How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems</a></h3>
           <p class="authors"><strong>Xiuming Liu</strong>, Le Gai, Zhiyuan Chang, Peiyang Li, Bin Zhu, Shuo Wang<sup>†</sup>, Chao Feng<sup>†</sup></p>
           <ul class="publication-points">
             <li><strong>End-to-end protocol risk benchmark:</strong> Evaluated five risk classes and 13 subclasses across A2A, ANP, and BCS using 975 matched malicious-benign task pairs across five business domains.</li>

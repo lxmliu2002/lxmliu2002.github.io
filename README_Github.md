@@ -29,9 +29,11 @@ My research focuses on building safe, reliable, and transparent AI systems. I am
 
 ## Selected Publications
 
-### How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems
+### [How Far Does the Poison Travel? Benchmarking Protocol Exploits Across Long-Horizon Tasks in Multi-Agent Systems](https://arxiv.org/abs/2610.15529)
 
-**Xiuming Liu** · First Author · Under Review
+**USENIX Security 2027 (Accept on Shepherd Approval)** · First Author
+
+[Paper](https://arxiv.org/abs/2610.15529)
 
 - Introduces PROTOECHO, an end-to-end benchmark for protocol risks across A2A, ANP, and BCS.
 - Evaluates 975 matched malicious-benign task pairs across five domains and three frontier models.
@@ -67,9 +69,11 @@ I was also selected for the [NII International Internship Program](https://www.n
 
 ## Selected Honors
 
+- National Second Prize, 2026 China Youth Sci-Tech Innovation “Open Competition for Key Projects” Challenge
+- National Scholarship for Master's Students, 2026
 - Double Champion, 2025 Tencent Kaiwu AI Global Open Challenge
 - National Excellence Award, 2025 National Disruptive Technology Innovation Competition
-- Raft Master (Top Prize), 2025 China Youth Sci-Tech Innovation Challenge
+- Raft Master (Top Prize), 2025 China Youth Sci-Tech Innovation “Open Competition for Key Projects” Challenge
 - Zhou Enlai Scholarship, the highest scholarship at Nankai University
 - National Scholarship, 2022 and 2024
 
